@@ -22,7 +22,7 @@
 
 ## Overview
 
-FoodSpeak is a cross-platform mobile app built with Flutter that uses AI to recognize food items from images, suggest recipes, provide nutritional information, and support accessibility with text-to-speech. It works both offline (using a local TensorFlow Lite model) and online (using cloud APIs for enhanced accuracy).
+FoodSpeak is a cross-platform mobile app built with Flutter that uses AI to recognize food items from images, suggest recipes, provide nutritional information, and support accessibility with text-to-speech. It works both offline (using a local TensorFlow Lite model) and online.
 
 ---
 
